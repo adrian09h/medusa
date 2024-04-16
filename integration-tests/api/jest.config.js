@@ -21,4 +21,4 @@ module.exports = {
   setupFilesAfterEnv: ["../setup.js"],
   globalSetup: "../globalSetup.js",
   globalTeardown: "../globalTeardown.js",
-}
+};

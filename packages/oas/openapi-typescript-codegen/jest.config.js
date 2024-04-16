@@ -11,4 +11,4 @@ module.exports = {
   testEnvironment: `node`,
   moduleFileExtensions: [`js`, `ts`],
   testTimeout: 30000,
-}
+};

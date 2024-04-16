@@ -9,4 +9,4 @@ const uiPath = path.join(root, "**/*.{js,ts,jsx,tsx,mdx}")
 module.exports = {
   ...coreConfig,
   content: [uiPath],
-}
+};

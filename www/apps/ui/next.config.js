@@ -19,4 +19,4 @@ const nextConfig = {
   reactStrictMode: true,
 }
 
-module.exports = withContentlayer(nextConfig)
+module.exports = withContentlayer(nextConfig);

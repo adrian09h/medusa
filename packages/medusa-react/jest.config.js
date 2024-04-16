@@ -15,4 +15,4 @@ module.exports = {
     // Issue is fixed in newer versions of UUID, but since it's a transitive dependency, we need to force it here.
     "^uuid$": "uuid",
   },
-}
+};

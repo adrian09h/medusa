@@ -25,4 +25,4 @@ module.exports = {
       "magnifying-glass-dark": "url('/images/magnifying-glass-dark.svg')",
     },
   },
-}
+};

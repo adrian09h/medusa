@@ -19,4 +19,4 @@ module.exports = {
   moduleFileExtensions: [`js`, `ts`],
   modulePathIgnorePatterns: ["dist/"],
   /*setupFilesAfterEnv: ["<rootDir>/integration-tests/setup.js"],*/
-}
+};

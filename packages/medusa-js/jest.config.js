@@ -10,4 +10,4 @@ module.exports = {
     ".(ts|tsx)$": require.resolve("ts-jest/dist/"),
   },
   testEnvironment: "jsdom",
-}
+};

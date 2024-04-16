@@ -28,4 +28,4 @@ module.exports = {
   transform: { "^.+\\.[jt]s$": ["@swc/jest"] },
   setupFiles: ["<rootDir>/integration-tests/setup-env.js"],
   setupFilesAfterEnv: ["<rootDir>/integration-tests/setup.js"],
-}
+};

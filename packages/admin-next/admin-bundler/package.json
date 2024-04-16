@@ -2,7 +2,7 @@
   "name": "@medusajs/admin-bundler",
   "version": "0.0.0",
   "scripts": {
-    "build": "rimraf dist && tsup"
+    "build": "node init && rimraf dist && tsup"
   },
   "bin": {
     "medusa-admin": "./bin/medusa-admin.js"

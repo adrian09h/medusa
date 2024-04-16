@@ -4,7 +4,7 @@
   "types": "dist/index.d.ts",
   "main": "dist/index.js",
   "scripts": {
-    "build": "tsc"
+    "build": "node init && tsc"
   },
   "devDependencies": {
     "typescript": "^5.3.3"

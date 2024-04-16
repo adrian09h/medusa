@@ -3,4 +3,4 @@ module.exports = {
   transform: {
     "^.+\\.[jt]s?$": `../../jest-transformer.js`,
   },
-}
+};
